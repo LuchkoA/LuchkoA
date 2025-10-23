@@ -101,7 +101,7 @@ Python для аналізу даних
 
 Email: annaluchko55@gmail.com
 
-LinkedIn: linkedin.com/in/анна-лучко-92b3b9343
+LinkedIn: www.linkedin.com/in/анна-лучко-92b3b9343
 
 
 # 💡 Про мене
