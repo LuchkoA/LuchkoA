@@ -50,7 +50,7 @@ Excel (розширені функції)
 
 База даних: PostgreSQL
 
-Переглянути проект →
+**[Переглянути проект →](https://github.com/LuchkoA/sales-analysis-superstore)**
 
 </details>
 <details>
@@ -62,7 +62,7 @@ Excel (розширені функції)
 
 База даних: MySQL
 
-Переглянути проект →
+**[Переглянути проект →](https://github.com/LuchkoA/User-Marketing-Analytics)**
 
 </details>
 
@@ -74,17 +74,10 @@ Excel (розширені функції)
 
 Навички: DAX, моделювання даних, візуалізації
 
-Посилання на скріншоти →
+**[Переглянути проект →](https://github.com/LuchkoA/PowerBI-Sales-Analysis)**
 
 </details>
-<details>
-<summary><b>2. HR Analytics Dashboard</b></summary>
 
-Опис: Аналіз показників персоналу та плинності кадрів
-Навички: Параметри, фільтри, кастомні візуалізації
-Посилання на скріншоти →
-
-</details>
 
 # 📚 Навчання
 
