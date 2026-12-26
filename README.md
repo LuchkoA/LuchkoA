@@ -48,7 +48,7 @@ Excel (розширені функції)
 
 Навички: JOIN, GROUP BY, агрегатні функції
 
-База даних: PostgreSQL
+База даних: MySQL
 
 **[Переглянути проект →](https://github.com/LuchkoA/sales-analysis-superstore)**
 
